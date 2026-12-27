@@ -154,6 +154,19 @@ h2{font-size:clamp(32px,4.4vw,56px);color:var(--deep)}
 .bar__val{font:800 18px var(--display)}
 .bars figcaption{font-size:13px;color:#7FB5B0;margin-top:6px}
 
+/* why points */
+.points{display:grid;gap:18px}
+.point{display:flex;gap:20px;background:rgba(255,255,255,.06);border-radius:18px;padding:24px 26px}
+.point__n{font:800 italic 28px/1 var(--display);color:var(--turq);flex:none;width:44px}
+.point h3{font-size:21px;color:#fff;letter-spacing:-.01em}
+.point p{font-size:15px;color:var(--soft);margin-top:6px}
+
+/* made here */
+.made{display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px}
+.made figure{position:relative;border-radius:var(--radius);overflow:hidden;height:380px}
+.made img{width:100%;height:100%;object-fit:cover}
+.made figcaption{position:absolute;left:16px;bottom:16px;background:rgba(6,23,24,.78);color:#fff;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px}
+
 /* timeline */
 .timeline{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:t}
 .timeline li{display:flex;flex-direction:column;gap:8px}
@@ -217,7 +230,9 @@ h2{font-size:clamp(32px,4.4vw,56px);color:var(--deep)}
   .plans{grid-template-columns:1fr}
   .plan--main{transform:none}
   .timeline{grid-template-columns:1fr 1fr}
-  .team{grid-template-columns:1fr}
+  .made{grid-template-columns:1fr 1fr}
+  .made__big{grid-column:1/3}
+  .made figure{height:260px}
   .footer__in{grid-template-columns:1fr}
   .section{padding:80px 0}
   .fab{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;justify-content:center;background:var(--turq);color:var(--deep);font:700 16px var(--body);padding:16px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}

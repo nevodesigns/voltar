@@ -17,7 +17,7 @@ It's a static site with plain HTML, CSS and a little JavaScript, so there's no b
 ## Structure
 
 ```
-index.html            single-page site (sections: hero, calculator, product, pricing, why, story, team, FAQ)
+index.html            single-page site (sections: hero, calculator, product, pricing, why, story, made in Abeokuta, FAQ)
 assets/css/style.css  brand tokens and layout (Deep Teal #003B3B, Turquoise #00D8C8, Montserrat + Inter)
 assets/js/main.js     runtime calculator and mobile menu
 assets/img/           logo SVGs, product cutout and photos (WebP), social image
